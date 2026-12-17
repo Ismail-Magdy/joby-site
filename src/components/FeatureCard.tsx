@@ -7,6 +7,7 @@ type FeatureCardProps = {
   eyebrow?: string
   title: string
   description: string
+  highlights?: readonly string[]
   reverse?: boolean
   children: ReactNode
   variants?: Variants
@@ -17,6 +18,7 @@ export function FeatureCard({
   eyebrow,
   title,
   description,
+  highlights,
   reverse = false,
   children,
   variants = featureCardItemVariants,
@@ -35,12 +37,24 @@ export function FeatureCard({
               {eyebrow}
             </span>
           ) : null}
-          <h2 className="mt-3 font-heading text-3xl font-normal tracking-wide text-slate-900 sm:text-4xl">
+          <h3 className="mt-3 font-heading text-3xl font-normal tracking-wide text-slate-900 sm:text-4xl">
             {title}
-          </h2>
+          </h3>
           <p className="mt-4 font-sans text-lg leading-relaxed text-slate-600">
             {description}
           </p>
+          {highlights && highlights.length > 0 ? (
+            <ul className="mt-5 flex flex-wrap gap-2" aria-label={`${title} highlights`}>
+              {highlights.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-full border border-slate-200/80 bg-slate-100/80 px-3 py-1 font-sans text-xs font-medium text-slate-700"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </div>
 
         {/* Phone mockups */}

@@ -9,7 +9,7 @@ import {
 import { TiltScreenshot } from './TiltScreenshot'
 
 export function FeaturesSection() {
-  const { profiles, gamification, seamless } = JOB_SEEKER_FEATURES
+  const { profiles, gamification, store, viewsAndUx } = JOB_SEEKER_FEATURES
 
   return (
     <section
@@ -29,11 +29,11 @@ export function FeaturesSection() {
             id="features-heading"
             className="font-heading text-3xl font-normal tracking-wide text-slate-900 sm:text-4xl"
           >
-            Built for Ambitious Talent (Job Seekers)
+            Built for Ambitious Talent
           </h2>
           <p className="mt-3 font-sans text-lg text-slate-600">
-            Profiles, rewards, and a calm experience&nbsp; even when the
-            network disagrees.
+            Structured profiles, server synced daily mini games, Profile Crowns,
+            Pixel Pets, and real time company view alerts.
           </p>
         </motion.div>
 
@@ -42,13 +42,14 @@ export function FeaturesSection() {
           variants={featureListVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.1 }}
+          viewport={{ once: true, amount: 0.08 }}
         >
           <FeatureCard
             variants={featureCardItemVariants}
             title={profiles.title}
             eyebrow={profiles.eyebrow}
             description={profiles.description}
+            highlights={profiles.highlights}
           >
             {profiles.screens.map((screen) => (
               <TiltScreenshot
@@ -66,6 +67,7 @@ export function FeaturesSection() {
             eyebrow={gamification.eyebrow}
             reverse
             description={gamification.description}
+            highlights={gamification.highlights}
           >
             {gamification.screens.map((screen) => (
               <TiltScreenshot
@@ -78,11 +80,29 @@ export function FeaturesSection() {
 
           <FeatureCard
             variants={featureCardItemVariants}
-            title={seamless.title}
-            eyebrow={seamless.eyebrow}
-            description={seamless.description}
+            title={store.title}
+            eyebrow={store.eyebrow}
+            description={store.description}
+            highlights={store.highlights}
           >
-            {seamless.screens.map((screen) => (
+            {store.screens.map((screen) => (
+              <TiltScreenshot
+                key={screen.src}
+                src={screen.src}
+                alt={screen.alt}
+              />
+            ))}
+          </FeatureCard>
+
+          <FeatureCard
+            variants={featureCardItemVariants}
+            title={viewsAndUx.title}
+            eyebrow={viewsAndUx.eyebrow}
+            reverse
+            description={viewsAndUx.description}
+            highlights={viewsAndUx.highlights}
+          >
+            {viewsAndUx.screens.map((screen) => (
               <TiltScreenshot
                 key={screen.src}
                 src={screen.src}

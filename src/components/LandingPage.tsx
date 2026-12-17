@@ -8,22 +8,25 @@ import { ImageMarquee } from './ImageMarquee'
 import { MobileBottomNav } from './MobileBottomNav'
 import { Navbar } from './Navbar'
 import { ParticleTrail } from './ParticleTrail'
+import { ToastProvider } from './ToastProvider'
 
 export function LandingPage() {
   return (
-    <div className="min-h-screen bg-white font-sans text-slate-900 antialiased">
-      <ParticleTrail />
-      <Navbar />
-      <MobileBottomNav />
-      <main>
-        <Hero />
-        <FeaturesSection />
-        <CompanyFeaturesSection />
-        <ImageMarquee />
-        <AboutSection />
-        <ContactSection />
-        <FooterCta />
-      </main>
-    </div>
+    <ToastProvider>
+      <div className="min-h-screen bg-white font-sans text-slate-900 antialiased">
+        <ParticleTrail />
+        <Navbar />
+        <MobileBottomNav />
+        <main>
+          <Hero />
+          <FeaturesSection />
+          <CompanyFeaturesSection />
+          <ImageMarquee />
+          <AboutSection />
+          <ContactSection />
+          <FooterCta />
+        </main>
+      </div>
+    </ToastProvider>
   )
 }

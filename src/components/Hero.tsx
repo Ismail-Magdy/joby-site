@@ -1,12 +1,15 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { MessageCircle } from 'lucide-react'
-import { WHATSAPP_BETA_URL } from '../config/site'
+import { ArrowUpRight } from 'lucide-react'
+import { COMING_SOON_MESSAGES, WEB_APP_URL } from '../config/site'
 import { HERO_SCREENS } from '../data/mockups'
 import { AnimatedPhone } from './AnimatedPhone'
 import { Button } from './Button'
+import { StoreBadges } from './StoreBadges'
+import { useToast } from './ToastProvider'
 
 export function Hero() {
   const reduceMotion = useReducedMotion()
+  const { handleLaunchLink } = useToast()
 
   return (
     <section className="relative overflow-hidden pt-28 pb-20 sm:pt-32 sm:pb-24">
@@ -26,23 +29,28 @@ export function Hero() {
             Career Moves Made Easy, Smart, and Rewarding.
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-pretty font-sans text-lg text-slate-600 lg:mx-0">
-            The first gamified recruitment app in the MENA region that rewards
-            your job hunt.
+            The first gamified recruitment app in the MENA region, complete with
+            daily mini games, Profile Crowns, Pixel Pets, and structured talent
+            discovery.
           </p>
           <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start">
             <Button
-              href={WHATSAPP_BETA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+              onClick={() =>
+                handleLaunchLink(WEB_APP_URL, COMING_SOON_MESSAGES.webApp)
+              }
               variant="primary"
               className="!py-3 !text-base"
             >
-              <MessageCircle className="size-5 shrink-0" aria-hidden />
-              Get Beta on WhatsApp
+              <ArrowUpRight className="size-5 shrink-0" aria-hidden />
+              Open Web App
             </Button>
             <Button href="#features" variant="secondary" className="!py-3 !text-base">
               Explore Features
             </Button>
+          </div>
+
+          <div className="mt-5 flex justify-center lg:justify-start">
+            <StoreBadges tone="light" className="justify-center lg:justify-start" />
           </div>
         </motion.div>
 

@@ -9,7 +9,7 @@ import {
 import { TiltScreenshot } from './TiltScreenshot'
 
 export function CompanyFeaturesSection() {
-  const { profiles, pipeline, clarity } = COMPANY_FEATURES
+  const { discovery, profiles, workspace } = COMPANY_FEATURES
 
   return (
     <section
@@ -29,11 +29,11 @@ export function CompanyFeaturesSection() {
             id="company-features-heading"
             className="font-heading text-3xl font-normal tracking-wide text-slate-900 sm:text-4xl"
           >
-            Powering Forward-Thinking Companies
+            Powering Forward Thinking Companies
           </h2>
           <p className="mt-3 font-sans text-lg text-slate-600">
-            Discover qualified candidates, review rich profiles, and keep your
-            hiring pipeline organized in one focused workspace.
+            Filter across 17 job categories, discover Crown ranked candidates,
+            inspect CVs instantly, and manage your saved talent shortlist.
           </p>
         </motion.div>
 
@@ -42,53 +42,53 @@ export function CompanyFeaturesSection() {
           variants={featureListVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.1 }}
+          viewport={{ once: true, amount: 0.08 }}
         >
+          <FeatureCard
+            variants={featureCardItemVariants}
+            title={discovery.title}
+            eyebrow={discovery.eyebrow}
+            description={discovery.description}
+            highlights={discovery.highlights}
+          >
+            {discovery.screens.map((screen) => (
+              <TiltScreenshot
+                key={screen.src}
+                src={screen.src}
+                alt={screen.alt}
+              />
+            ))}
+          </FeatureCard>
+
           <FeatureCard
             variants={featureCardItemVariants}
             title={profiles.title}
             eyebrow={profiles.eyebrow}
+            reverse
             description={profiles.description}
+            highlights={profiles.highlights}
           >
             {profiles.screens.map((screen) => (
               <TiltScreenshot
                 key={screen.src}
                 src={screen.src}
                 alt={screen.alt}
-                caption={screen.caption}
               />
             ))}
           </FeatureCard>
 
           <FeatureCard
             variants={featureCardItemVariants}
-            title={pipeline.title}
-            eyebrow={pipeline.eyebrow}
-            reverse
-            description={pipeline.description}
+            title={workspace.title}
+            eyebrow={workspace.eyebrow}
+            description={workspace.description}
+            highlights={workspace.highlights}
           >
-            {pipeline.screens.map((screen) => (
+            {workspace.screens.map((screen) => (
               <TiltScreenshot
                 key={screen.src}
                 src={screen.src}
                 alt={screen.alt}
-                caption={screen.caption}
-              />
-            ))}
-          </FeatureCard>
-
-          <FeatureCard
-            variants={featureCardItemVariants}
-            title={clarity.title}
-            eyebrow={clarity.eyebrow}
-            description={clarity.description}
-          >
-            {clarity.screens.map((screen) => (
-              <TiltScreenshot
-                key={screen.src}
-                src={screen.src}
-                alt={screen.alt}
-                caption={screen.caption}
               />
             ))}
           </FeatureCard>

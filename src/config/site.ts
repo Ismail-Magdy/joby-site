@@ -1,8 +1,15 @@
-const DEFAULT_WHATSAPP_BETA = 'https://wa.me/201507090603'
+/**
+ * Centralized launch URLs — plug in live links here when ready.
+ * Leaving a URL empty ('') triggers the Coming Soon toast feedback.
+ */
+export const WEB_APP_URL = ''
+export const GOOGLE_PLAY_URL = ''
+export const APP_STORE_URL = ''
 
-/** Join Beta / primary CTA  WhatsApp chat. */
-export const WHATSAPP_BETA_URL =
-  import.meta.env.VITE_WHATSAPP_BETA_URL?.trim() || DEFAULT_WHATSAPP_BETA
+export const COMING_SOON_MESSAGES = {
+  webApp: "Web App is coming soon, we're actively building it right now.",
+  store: "This feature isn't available yet, launching soon.",
+} as const
 
 export const CONTACT = {
   phoneDisplay: '01507090603',

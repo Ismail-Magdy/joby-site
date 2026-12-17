@@ -1,5 +1,7 @@
-import { LOGO_SVG, WHATSAPP_BETA_URL } from '../config/site'
+import { ArrowUpRight } from 'lucide-react'
+import { COMING_SOON_MESSAGES, LOGO_SVG, WEB_APP_URL } from '../config/site'
 import { Button } from './Button'
+import { useToast } from './ToastProvider'
 
 const links = [
   { label: 'Features', href: '#features' },
@@ -9,6 +11,8 @@ const links = [
 ] as const
 
 export function Navbar() {
+  const { handleLaunchLink } = useToast()
+
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 bg-white/80 font-sans backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -35,26 +39,28 @@ export function Navbar() {
             </a>
           ))}
           <Button
-            href={WHATSAPP_BETA_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            onClick={() =>
+              handleLaunchLink(WEB_APP_URL, COMING_SOON_MESSAGES.webApp)
+            }
             variant="primary"
             className="!px-4 !py-2 !text-sm"
           >
-            Join Beta
+            <ArrowUpRight className="size-4 shrink-0" aria-hidden />
+            Open Web App
           </Button>
         </nav>
 
         {/* Mobile: Just the CTA, no hamburger menu since we have a bottom nav */}
         <div className="flex items-center gap-2 md:hidden">
           <Button
-            href={WHATSAPP_BETA_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            onClick={() =>
+              handleLaunchLink(WEB_APP_URL, COMING_SOON_MESSAGES.webApp)
+            }
             variant="primary"
             className="!px-3 !py-2 !text-xs"
           >
-            Join Beta
+            <ArrowUpRight className="size-3.5 shrink-0" aria-hidden />
+            Open Web App
           </Button>
         </div>
       </div>

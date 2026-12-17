@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { ArrowUpRight } from 'lucide-react'
 import { COMING_SOON_MESSAGES, CONTACT, WEB_APP_URL } from '../config/site'
 import { Button } from './Button'
 import { StoreBadges } from './StoreBadges'
@@ -79,7 +78,6 @@ export function FooterCta() {
               variant="primary"
               className="!py-3 !text-base"
             >
-              <ArrowUpRight className="size-5 shrink-0" aria-hidden />
               Open Web App
             </Button>
             <StoreBadges tone="dark" className="justify-center" />

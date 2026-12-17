@@ -12,20 +12,20 @@ export type MockupItem = {
   detail?: string
 }
 
-// ── Common Screens ──────────────────────────────────────────
+//  Common Screens
 
 export const COMMON_SCREENS: MockupItem[] = [
   {
     src: '/assets/common/splash.jpeg',
     alt: 'Joby splash screen',
     caption: 'Welcome to JOBY',
-    detail: 'Fast, clean launch into your career hub',
+    detail: 'Fast, Clean Launch Into Your Career Hub',
   },
   {
     src: '/assets/common/on_boarding.jpeg',
     alt: 'Joby onboarding screen',
     caption: 'Smart Onboarding',
-    detail: 'Get started in seconds as talent or a hiring company',
+    detail: 'Get Started in Seconds as Talent or a Hiring Company',
   },
   {
     src: '/assets/common/login.jpeg',
@@ -37,67 +37,67 @@ export const COMMON_SCREENS: MockupItem[] = [
     src: '/assets/common/sign_up.jpeg',
     alt: 'Joby sign up screen',
     caption: 'Create Account',
-    detail: 'Join JOBY and build your structured profile',
+    detail: 'Join JOBY and Build Your Structured Profile',
   },
   {
     src: '/assets/common/reset-password.jpeg',
     alt: 'Joby reset password screen',
     caption: 'Password Recovery',
-    detail: 'Quick and guided password reset flow',
+    detail: 'Quick and Guided Password Reset Flow',
   },
   {
     src: '/assets/common/off_line.jpeg',
     alt: 'Joby offline mode screen',
     caption: 'Friendly Offline Mode',
-    detail: 'Graceful handling when your connection drops',
+    detail: 'Graceful Handling When Your Connection Drops',
   },
   {
     src: '/assets/common/feed-back.jpeg',
     alt: 'Joby feedback screen',
     caption: 'Share Feedback',
-    detail: 'Send ideas and bug reports directly to the team',
+    detail: 'Send Ideas and Bug Reports Directly to The Team',
   },
   {
     src: '/assets/common/feed-back-two.jpeg',
     alt: 'Joby feedback confirmation',
     caption: 'Feedback Sent',
-    detail: 'Instant confirmation when your feedback arrives',
+    detail: 'Instant Confirmation When Your Feedback Arrives',
   },
   {
     src: '/assets/common/about-us-one.jpeg',
     alt: 'Joby about us overview',
     caption: 'About JOBY',
-    detail: 'Our mission to make MENA hiring rewarding',
+    detail: 'Our Mission to Make MENA Hiring Rewarding',
   },
   {
     src: '/assets/common/about-us-two.jpeg',
     alt: 'Joby about team',
     caption: 'How JOBY Works',
-    detail: 'Built for both ambitious talent and modern teams',
+    detail: 'Built For Both Ambitious Talent and Modern Teams',
   },
   {
     src: '/assets/common/about-us-three.jpeg',
     alt: 'Joby about vision',
     caption: 'Our Vision',
-    detail: 'Turning job hunting into measurable momentum',
+    detail: 'Turning Job Hunting into Measurable Momentum',
   },
   {
     src: '/assets/common/log_out.jpeg',
     alt: 'Joby logout confirmation',
     caption: 'Sign Out Prompt',
-    detail: 'Clean confirmation before ending your session',
+    detail: 'Clean Confirmation Before Ending Your Session',
   },
   {
     src: '/assets/common/exit_app.jpeg',
     alt: 'Joby exit app prompt',
     caption: 'Exit Confirmation',
-    detail: 'Prevents accidental exits mid session',
+    detail: 'Prevents Accidental Exits Mid Session',
   },
   {
     src: '/assets/common/exit-app-two.jpeg',
     alt: 'Joby exit app alternate',
     caption: 'Quick Exit Dialog',
-    detail: 'Stay or leave with a single tap.',
+    detail: 'Stay or Leave with a Single Tap',
   },
 ]
 
@@ -108,238 +108,238 @@ export const USER_SCREENS: MockupItem[] = [
     src: '/assets/users/profile-one.jpeg',
     alt: 'Complete job seeker profile',
     caption: 'Smart Talent Profile',
-    detail: 'Structured role, experience level, Crowns, and CV in one view',
+    detail: 'Structured Role, Experience Level, Crowns, And CV In One View',
   },
   {
     src: '/assets/users/profile-two.jpeg',
     alt: 'Job seeker profile details',
     caption: 'Profile Highlights',
-    detail: 'Showcase your skills, links, and readiness at a glance',
+    detail: 'Showcase Your Skills, Links, And Readiness At A Glance',
   },
   {
     src: '/assets/users/game-screen-one.jpeg',
     alt: 'Daily Mini Games Hub',
     caption: 'Daily Mini Games Hub',
-    detail: '4 server synced mini games that reset daily at 12:00 AM.',
+    detail: 'Four Mini Games That Reset Daily At 12:00 AM',
   },
   {
     src: '/assets/users/game-screen-two.jpeg',
     alt: 'Mini games progress and rewards',
     caption: 'Make Progress',
-    detail: 'Play on any device with Supabase backed daily streaks.',
+    detail: 'Play On Any Device With Supabase Backed Daily Streaks',
   },
   {
     src: '/assets/users/game-one.jpeg',
     alt: 'Daily mini game one',
     caption: 'Mini Game Challenge 1',
-    detail: 'Quick daily brainteaser to earn Points.',
+    detail: 'Quick Daily Brainteaser To Earn Points',
   },
   {
     src: '/assets/users/game-two.jpeg',
     alt: 'Daily mini game two',
     caption: 'Mini Game Challenge 2',
-    detail: 'Interactive puzzle built for fast daily wins.',
+    detail: 'Interactive Puzzle Built For Fast Daily Wins',
   },
   {
     src: '/assets/users/game-three.jpeg',
     alt: 'Daily mini game three',
     caption: 'Mini Game Challenge 3',
-    detail: 'Keep your streak alive and stack bonus Points.',
+    detail: 'Keep Your Streak Alive And Stack Bonus Points',
   },
   {
     src: '/assets/users/game-four.jpeg',
     alt: 'Daily mini game four',
     caption: 'Mini Game Challenge 4',
-    detail: 'Complete all 4 daily games to maximize rewards.',
+    detail: 'Complete All 4 Daily Games To Maximize Rewards',
   },
   {
     src: '/assets/users/store-one.jpeg',
     alt: 'JOBY Rewards Store',
     caption: 'Rewards Store',
-    detail: 'Spend Points on Profile Crowns and Pixel Pets.',
+    detail: 'Spend Points On Profile Crowns And Pixel Pets',
   },
   {
     src: '/assets/users/store-two.jpeg',
     alt: 'Profile Crowns in Rewards Store',
     caption: 'Profile Crowns',
-    detail: 'Mint Crowns (100 Points = 1 Crown) to rank higher for companies.',
+    detail: 'Mint Crowns (100 Points = 1 Crown) To Rank Higher For Companies',
   },
   {
     src: '/assets/users/store-three.jpeg',
     alt: 'Pixel Pets and JOBY Buddy',
     caption: 'Pets & JOBY Buddy',
-    detail: 'Equip interactive pixel companions with bounce physics & chats.',
+    detail: 'Equip Interactive Pixel Companions With Bounce Physics & Chats',
   },
   {
     src: '/assets/users/points-one.jpeg',
     alt: 'Points dashboard overview',
     caption: 'Points Balance',
-    detail: 'Track earned Points from daily games and check-ins.',
+    detail: 'Track Earned Points From Daily Games And Check-Ins',
   },
   {
     src: '/assets/users/points-two.jpeg',
     alt: 'Points earning detail',
     caption: 'Streak Rewards',
-    detail: 'Every check-in and game win builds your balance.',
+    detail: 'Every Check-In And Game Win Builds Your Balance',
   },
   {
     src: '/assets/users/awesome.jpeg',
     alt: 'Achievement celebration',
     caption: 'Milestone Celebration',
-    detail: 'Rewarding feedback when you level up your profile.',
+    detail: 'Rewarding Feedback When You Level Up Your Profile',
   },
   {
     src: '/assets/users/company-view-one.jpeg',
     alt: 'Profile Views notification list',
     caption: 'Profile Views Tracker',
-    detail: 'See which companies viewed your profile with unread indicators.',
+    detail: 'See Which Companies Viewed Your Profile With Unread Indicators',
   },
   {
     src: '/assets/users/company-view-two.jpeg',
     alt: 'Company profile view detail',
     caption: 'Company View Details',
-    detail: 'Two stage notifications so you never miss recruiter interest.',
+    detail: 'Two Stage Notifications So You Never Miss Recruiter Interest',
   },
   {
     src: '/assets/users/edit-profile-one.jpeg',
     alt: 'Cascading job category selection',
     caption: '17 Job Categories',
-    detail: 'Cascading Category → Job Title selection for accurate matching.',
+    detail: 'Cascading Category → Job Title Selection For Accurate Matching',
   },
   {
     src: '/assets/users/edit-profile-two.jpeg',
     alt: 'Profile editing details',
     caption: 'Structured Role Info',
-    detail: 'Normalized Mid Level & On Site nomenclature.',
+    detail: 'Normalized Mid Level & On Site Nomenclature',
   },
   {
     src: '/assets/users/experince.jpeg',
     alt: 'Experience and work type',
     caption: 'Experience & Work Type',
-    detail: 'Highlight seniority and preferred work arrangement.',
+    detail: 'Highlight Seniority And Preferred Work Arrangement',
   },
   {
     src: '/assets/users/links.jpeg',
     alt: 'Social links setup',
     caption: 'Social Links',
-    detail: 'Connect GitHub, LinkedIn, Behance, or personal sites.',
+    detail: 'Connect GitHub, LinkedIn, Behance, Or Personal Sites',
   },
   {
     src: '/assets/users/profile-picture.jpeg',
     alt: 'Profile picture upload',
     caption: 'Profile Photo',
-    detail: 'Clean avatar upload for a polished first impression.',
+    detail: 'Clean Avatar Upload For A Polished First Impression',
   },
   {
     src: '/assets/users/show-cv.jpeg',
     alt: 'CV document viewer',
     caption: 'CV Upload & Preview',
-    detail: 'In app CV preview so companies can inspect fast.',
+    detail: 'In App CV Preview So Companies Can Inspect Fast',
   },
   {
     src: '/assets/users/location-access.jpeg',
     alt: 'Location permission request',
     caption: 'Location Access',
-    detail: 'Clear permission prompt for accurate nearby matching.',
+    detail: 'Clear Permission Prompt For Accurate Nearby Matching',
   },
   {
     src: '/assets/users/location.jpeg',
     alt: 'Location selection view',
     caption: 'Location Overview',
-    detail: 'Set your city and preferred work region.',
+    detail: 'Set Your City And Preferred Work Region',
   },
   {
     src: '/assets/users/pick-location.jpeg',
     alt: 'Native GPS location picker',
     caption: 'Native GPS Picker',
-    detail: 'Pinpoint your exact location on the interactive map.',
+    detail: 'Pinpoint Your Exact Location On The Interactive Map',
   },
   {
     src: '/assets/users/settings.jpeg',
     alt: 'Job seeker settings',
     caption: 'Seeker Settings',
-    detail: 'Manage Profile Views, account preferences, and support.',
+    detail: 'Manage Profile Views, Account Preferences, And Support',
   },
   {
     src: '/assets/users/rate-app.jpeg',
     alt: 'Rate the JOBY app',
     caption: 'Rate JOBY',
-    detail: 'Share your rating right from the app.',
+    detail: 'Share Your Rating Right From The App',
   },
 ]
 
-// ── Company Screens ─────────────────────────────────────────
+// Company Screens 
 
 export const COMPANY_SCREENS: MockupItem[] = [
   {
     src: '/assets/company/talent-list.jpeg',
     alt: 'Company Home talent discovery list',
     caption: 'Talent Discovery',
-    detail: 'Horizontal category filters, More sheet, and Crown ranked candidates.',
+    detail: 'Horizontal Category Filters, More Sheet, And Crown Ranked Candidates',
   },
   {
     src: '/assets/company/show-talent.jpeg',
     alt: 'Talent detail card',
     caption: 'Instant Talent Preview',
-    detail: 'Inspect role, experience level, and Crowns without leaving the feed.',
+    detail: 'Inspect Role, Experience Level, And Crowns Without Leaving The Feed',
   },
   {
     src: '/assets/company/talent-profile.jpeg',
     alt: 'Full talent profile view',
     caption: 'Full Candidate Profile',
-    detail: 'Review structured skills, location, and CV in one tap.',
+    detail: 'Review Structured Skills, Location, And CV In One Tap',
   },
   {
     src: '/assets/company/talent-profile-two.jpeg',
     alt: 'Talent profile links and CV section',
     caption: 'Links & CV Inspection',
-    detail: 'Access social links and uploaded CV documents directly.',
+    detail: 'Access Social Links And Uploaded CV Documents Directly',
   },
   {
     src: '/assets/company/saved-talents.jpeg',
     alt: 'Saved talents collection',
     caption: 'Saved Talent Bookmarks',
-    detail: 'Shortlist top candidates for active roles.',
+    detail: 'Shortlist Top Candidates For Active Roles',
   },
   {
     src: '/assets/company/setup-company-profile.jpeg',
     alt: 'Company profile setup',
     caption: 'Company Onboarding',
-    detail: 'Set up your company brand and hiring presence quickly.',
+    detail: 'Set Up Your Company Brand And Hiring Presence Quickly',
   },
   {
     src: '/assets/company/edit-profile.jpeg',
     alt: 'Edit company profile',
     caption: 'Edit Company Profile',
-    detail: 'Keep company details, industry, and info up to date.',
+    detail: 'Keep Company Details, Industry, And Info Up To Date',
   },
   {
     src: '/assets/company/setting.jpeg',
     alt: 'Company settings screen',
     caption: 'Company Settings',
-    detail: 'Clean workspace controls for your hiring team.',
+    detail: 'Clean Workspace Controls For Your Hiring Team',
   },
   {
     src: '/assets/company/rate-app.jpeg',
     alt: 'Company rate app screen',
     caption: 'Rate JOBY',
-    detail: 'Quick in app feedback for hiring teams.',
+    detail: 'Quick In App Feedback For Hiring Teams',
   },
   {
     src: '/assets/company/empty-talent-list.jpeg',
     alt: 'Empty talent list state',
     caption: 'Empty Filter State',
-    detail: 'Clear guidance when no candidates match a filter.',
+    detail: 'Clear Guidance When No Candidates Match A Filter',
   },
   {
     src: '/assets/company/empty-saved.jpeg',
     alt: 'Empty saved talents state',
     caption: 'Empty Bookmarks State',
-    detail: 'Friendly prompt to start bookmarking talent.',
+    detail: 'Friendly Prompt To Start Bookmarking Talent',
   },
 ]
 
-// ── Feature Card Groupings ──────────────────────────────────
+//  Feature Card Groupings 
 
 export const JOB_SEEKER_FEATURES = {
   profiles: {
@@ -454,7 +454,7 @@ export const COMPANY_FEATURES = {
   },
 } as const
 
-// ── Live Showcase Tab Collections ───────────────────────────
+// Live Showcase Tab Collections 
 
 export const MARQUEE_TABS = {
   common: COMMON_SCREENS,
@@ -462,7 +462,7 @@ export const MARQUEE_TABS = {
   company: COMPANY_SCREENS,
 } as const
 
-// ── Hero Mockups ────────────────────────────────────────────
+// Hero Mockups 
 
 export const HERO_SCREENS = {
   left: COMMON_SCREENS.find((s) => s.src.includes('on_boarding'))!,

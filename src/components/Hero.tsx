@@ -1,5 +1,4 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowUpRight } from 'lucide-react'
 import { COMING_SOON_MESSAGES, WEB_APP_URL } from '../config/site'
 import { HERO_SCREENS } from '../data/mockups'
 import { AnimatedPhone } from './AnimatedPhone'
@@ -41,11 +40,7 @@ export function Hero() {
               variant="primary"
               className="!py-3 !text-base"
             >
-              <ArrowUpRight className="size-5 shrink-0" aria-hidden />
               Open Web App
-            </Button>
-            <Button href="#features" variant="secondary" className="!py-3 !text-base">
-              Explore Features
             </Button>
           </div>
 
@@ -58,7 +53,7 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="relative flex min-h-[280px] items-end justify-center gap-4 sm:min-h-[340px] sm:gap-6 lg:min-h-[400px]"
+          className="relative flex min-h-[280px] items-end justify-center gap-4 sm:min-h-[340px] sm:gap-7 lg:min-h-[400px]"
         >
           {!reduceMotion ? (
             <motion.div

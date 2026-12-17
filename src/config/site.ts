@@ -23,5 +23,5 @@ export const CONTACT = {
   tiktok: 'https://www.tiktok.com/@joby922?_r=1&_t=ZS-964FnlNpv1u',
 } as const
 
-/** Navbar brand mark (public path). */
+/** Navbar brand mark (public path) */
 export const LOGO_SVG = '/assets/svgs/joby_logo.svg'

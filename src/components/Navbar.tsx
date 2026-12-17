@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react'
 import { COMING_SOON_MESSAGES, LOGO_SVG, WEB_APP_URL } from '../config/site'
 import { Button } from './Button'
 import { useToast } from './ToastProvider'
@@ -45,7 +44,6 @@ export function Navbar() {
             variant="primary"
             className="!px-4 !py-2 !text-sm"
           >
-            <ArrowUpRight className="size-4 shrink-0" aria-hidden />
             Open Web App
           </Button>
         </nav>
@@ -59,7 +57,6 @@ export function Navbar() {
             variant="primary"
             className="!px-3 !py-2 !text-xs"
           >
-            <ArrowUpRight className="size-3.5 shrink-0" aria-hidden />
             Open Web App
           </Button>
         </div>
